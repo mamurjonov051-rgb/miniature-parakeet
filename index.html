@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARS SPACE — Ta'lim platformasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dima.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <main id="loginScreen" class="login-wrap">
+    <section class="login-card">
+      <div class="brand-mark">M<span>✦</span></div>
+      <p class="eyebrow">MARS SPACE ACADEMY</p>
+      <h1>Kelajakka <em>sayohat</em> shu yerdan boshlanadi.</h1>
+      <p class="muted intro">O‘rganing, yarating va yangi cho‘qqilarni zabt eting.</p>
+      <form id="loginForm">
+        <label>Login</label>
+        <input id="loginUsername" autocomplete="username" placeholder="Loginingizni kiriting" required />
+        <label>Parol</label>
+        <div class="password-box">
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Parolingizni kiriting" required />
+          <button type="button" id="togglePassword" class="eye">Ko‘rish</button>
+        </div>
+        <button class="primary-btn full" type="submit">Platformaga kirish <span>↗</span></button>
+        <p id="loginError" class="error"></p>
+      </form>
+      <div class="login-foot"><span class="status-dot"></span> Ta’lim platformasi · 2026</div>
+    </section>
+    <aside class="login-art">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="planet"></div><div class="planet-small"></div>
+      <div class="art-copy"><span class="tag">EXPLORE YOUR UNIVERSE</span><h2>Bilim — sening<br><em>super kuching.</em></h2><p>Har bir dars — yangi kashfiyot.</p></div>
+      <div class="art-bottom"><span>01 / LEARN</span><span>02 / CREATE</span><span>03 / DISCOVER</span></div>
+    </aside>
+  </main>
+
+  <div id="appScreen" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="side-brand"><div class="brand-mark small">M<span>✦</span></div><div><b>MARS SPACE</b><small>ACADEMY</small></div></div>
+      <div class="user-mini"><div class="avatar" id="sideAvatar">M</div><div><b id="sideName">Foydalanuvchi</b><small id="sideRole">Admin</small></div></div>
+      <nav id="sideNav"></nav>
+      <button id="logoutBtn" class="logout-btn">↪ <span>Chiqish</span></button>
+      <div class="sidebar-bottom">MAQSADINGNI BELGILA. OLAMNI KASHF ET.</div>
+    </aside>
+    <section class="main-area">
+      <header class="topbar"><div><p class="eyebrow" id="pageEyebrow">BOSHQARUV MARKAZI</p><h2 id="pageTitle">Dashboard</h2></div><div class="top-right"><span class="live-pill"><i></i> Tizim faol</span><div class="top-avatar" id="topAvatar">M</div></div></header>
+      <div id="content" class="content"></div>
+    </section>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="./dima.js"></script>
+</body>
+</html>
